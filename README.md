@@ -1,1 +1,1 @@
-Une reservation peut etre annulee par un utilisateur.
+Un utilisateur ou un administrateur peut annuler une reservation.
